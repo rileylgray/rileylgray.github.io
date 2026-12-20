@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="Puzzle Race: 1v1 Puzzle Games - Race a friend on the exact same puzzle in real time. Ten puzzle types, private rooms, daily challenges and offline solo practice. Coming soon to iOS and Android." />
+        <meta name="description" content="Puzzle Race: 1v1 Puzzle Games - Race a friend on the exact same puzzle in real time. Ten puzzle types, private rooms, daily challenges and offline solo practice. Available on the App Store, coming soon to Google Play." />
         <meta name="author" content="Riley Gray" />
         <title>Puzzle Race</title>
         <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
@@ -31,16 +31,17 @@
                     <h1 class="app-title">Puzzle Race</h1>
                     <p class="app-subtitle">Same puzzle. Same moment. Who's faster? Race a friend on the exact same puzzle, watch their progress bar fill in real time, and think fast to claim the win.</p>
 
-                    <p class="status">Coming soon to iOS &amp; Android</p>
+                    <p class="status">Out now on iOS &middot; coming soon to Android</p>
+                    <p class="status" id="room-invite" hidden></p>
 
                     <div class="store-buttons">
-                        <span class="store-btn soon">
+                        <a href="https://apps.apple.com/us/app/puzzle-race-1v1-puzzle-games/id6845652484" class="store-btn" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-apple"></i>
                             <span class="store-btn-text">
-                                <span class="store-btn-label">Coming soon to the</span>
+                                <span class="store-btn-label">Download on the</span>
                                 <span class="store-btn-name">App Store</span>
                             </span>
-                        </span>
+                        </a>
                         <span class="store-btn soon">
                             <i class="fab fa-google-play"></i>
                             <span class="store-btn-text">
@@ -138,5 +139,21 @@
                 </p>
             </section>
         </main>
+        <script>
+            // Room invites from the app link here with ?room=CODE: show the
+            // code, and pass it to Google Play as an install referrer so the
+            // app opens the room once installed.
+            (function () {
+                var code = new URLSearchParams(location.search).get('room');
+                if (!code || !/^[A-HJ-NP-Z2-9]{6}$/.test(code)) return;
+                var note = document.getElementById('room-invite');
+                note.textContent = 'You\'re invited! Room code: ' + code + ' \u2014 install the game, then tap Private Room and Join with code.';
+                note.hidden = false;
+                var referrer = encodeURIComponent('utm_source=invite&utm_medium=room&room=' + code);
+                document.querySelectorAll('a[href^="https://play.google.com/"]').forEach(function (a) {
+                    a.href += (a.href.indexOf('?') < 0 ? '?' : '&') + 'referrer=' + referrer;
+                });
+            })();
+        </script>
     </body>
 </html>
