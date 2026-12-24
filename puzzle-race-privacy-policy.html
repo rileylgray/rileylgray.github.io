@@ -82,7 +82,22 @@
                 challenge completion, and the moves you make in online races (used to verify results and prevent
                 cheating).
             </li>
+            <li>
+                <strong>Saved races.</strong> A race you finish online can be saved as a "ghost" that other players
+                race later. It holds your racer name, avatar, level and rating, and how your race went: your
+                progress over time, number of moves, time and score.
+            </li>
             <li>Solo practice progress and settings are stored only on your device.</li>
+        </ul>
+
+        <h3>Friends and safety</h3>
+        <ul>
+            <li>Your friend code, friends list, room invites, the players you block, and whether you are online.</li>
+            <li>
+                <strong>Reports.</strong> If you report or block a player, we store both players' IDs and racer names,
+                the reason, any details you add, the race it is about and the time. So that we see reports quickly,
+                a copy of each one is also sent to our private channel on Discord, a messaging service.
+            </li>
         </ul>
 
         <h3>Device, diagnostics and usage</h3>
@@ -92,6 +107,7 @@
                 and performance diagnostics.
             </li>
             <li>Gameplay events such as "match started" or "puzzle type played", used to understand how the game is played.</li>
+            <li>Gameplay events and crash reports are linked to your player ID.</li>
             <li>App integrity signals used to confirm requests come from the genuine app.</li>
         </ul>
 
@@ -124,7 +140,7 @@
         </p>
 
         <h2>4. Third-Party Services</h2>
-        <p>The app uses the following services provided by Google, which process data on our behalf and under their own terms:</p>
+        <p>The app uses the following services, which process data on our behalf and under their own terms. Firebase and AdMob are provided by Google.</p>
         <ul>
             <li>
                 <strong>Firebase</strong> (Authentication, Realtime Database, Cloud Functions, Analytics, Crashlytics,
@@ -135,13 +151,17 @@
                 <strong>Google AdMob</strong> and the Google User Messaging Platform (consent management) &mdash;
                 <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>
             </li>
+            <li>
+                <strong>Discord</strong> (copies of player reports) &mdash;
+                <a href="https://discord.com/privacy">Discord privacy policy</a>
+            </li>
         </ul>
         <p>Google's Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 
         <h2>5. Information Shared With Other Players</h2>
         <p>
-            Your racer name, avatar, cosmetics, level, rating and leaderboard positions are visible to other
-            players. Your email address and player account identifiers are never shown to other players. We do
+            Your racer name, avatar, cosmetics, level, rating, statistics, leaderboard positions, saved races and
+            whether you are online are visible to other players. Your email address and player account identifiers are never shown to other players. We do
             not sell your personal information.
         </p>
 
@@ -158,15 +178,21 @@
         <p>
             Account and game data are kept for as long as your account exists. Live race records are removed from
             our servers within 6 hours of the race ending (your personal match history stays in your account),
-            daily challenge data after 7 days, and weekly leaderboards after 3 weeks.
+            daily challenge data after 7 days, and weekly leaderboards after 3 weeks. Saved races are kept until
+            newer ones replace them.
         </p>
         <p>
-            You can permanently delete your account and all associated server data at any time in the app under
+            You can permanently delete your account at any time in the app under
             Settings &rarr; Account &rarr; Delete my account, or by emailing
             <a href="mailto:realgamesrealfun@outlook.com">realgamesrealfun@outlook.com</a> with your Player ID
             (shown in Settings &rarr; Account). We process email requests within 30 days. Crash reports and
             analytics data are kept by Google for the retention periods set in their services (up to 14 months
             for analytics).
+        </p>
+        <p>
+            Deleting your account removes your profile, statistics, match history, friends, blocks, saved races and
+            leaderboard entries. Two things stay: reports, which we keep for as long as we need them for safety, and
+            the racer name and avatar shown in the match history of players you raced.
         </p>
 
         <h2>8. Security</h2>

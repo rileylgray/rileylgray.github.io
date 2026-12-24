@@ -110,10 +110,15 @@
 
         <h3>3.3 Reports</h3>
         <p>
-            If you report a player, the app saves a report for us to review. A report contains the room
-            code, your anonymous user ID, the reported player's anonymous user ID and nickname, the
-            reason you chose, up to the last five chat messages the reported player sent in the room,
-            and the time.
+            If you report or block a player, the app saves a report for us to review. A report contains
+            the room code, your anonymous user ID, the reported player's anonymous user ID and nickname,
+            the reason you chose, the time, what you reported (such as a message), and up to the last five
+            chat messages the reported player sent in the room.
+        </p>
+        <p>
+            So that we see reports quickly, a copy of each one is also sent to our private channel on
+            Discord, a messaging service. If we ban a player for breaking the rules, we keep their
+            anonymous user ID so they cannot make or join rooms.
         </p>
         <p>
             Why: To moderate the app, act on abuse, and keep players safe. The host of the room is told
@@ -157,7 +162,8 @@
             Your nickname, your avatar, and the fact that you have accepted the house rules are
             stored on your device using standard on-device storage. Muting a player only hides their
             chat on your phone, for as long as you are in that room; they are not told, and nothing
-            is sent to our servers.
+            is sent to our servers. The list of players you have blocked is also kept only on your phone,
+            but blocking someone files a report, as described in Section 3.3.
         </p>
         <p>
             Practice with Bots runs entirely on your phone. Nothing you draw or type in a practice
@@ -167,7 +173,7 @@
         <h2>4. How We Share Data</h2>
         <ul>
             <li><strong>With the other players in your room</strong>, as described in Section 3.2.</li>
-            <li><strong>With our service providers</strong>, who process data for us: Google Firebase (Authentication, Realtime Database, Cloud Functions and Analytics).</li>
+            <li><strong>With our service providers</strong>, who process data for us: Google Firebase (Authentication, Realtime Database, Cloud Functions and Analytics), and Discord, which receives copies of reports.</li>
             <li><strong>With advertising partners</strong>: Google AdMob, and the ad partners Google works with, as described in Section 3.5.</li>
             <li><strong>When required by law</strong>, or when needed to protect the safety of our players or others.</li>
         </ul>
@@ -189,12 +195,13 @@
         <ul>
             <li>Google Firebase (Authentication, Realtime Database, Cloud Functions): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noreferrer">https://firebase.google.com/support/privacy</a></li>
             <li>Google Analytics for Firebase and Google AdMob: <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">https://policies.google.com/privacy</a></li>
+            <li>Discord (copies of reports): <a href="https://discord.com/privacy" target="_blank" rel="noreferrer">https://discord.com/privacy</a></li>
         </ul>
 
         <h2>7. Data Retention and Deletion</h2>
         <ul>
             <li><strong>Rooms</strong> (nicknames, avatars, drawings, answers, votes, scores and chat) are deleted automatically within two days.</li>
-            <li><strong>Reports</strong> are kept for as long as we need them for moderation and safety.</li>
+            <li><strong>Reports</strong>, including the copies on Discord, are kept for as long as we need them for moderation and safety.</li>
             <li><strong>On-device data</strong> is removed when you uninstall the app.</li>
             <li><strong>Analytics and advertising data</strong> are kept by Google under its own retention policies.</li>
         </ul>

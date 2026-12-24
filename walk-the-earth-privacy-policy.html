@@ -96,18 +96,28 @@
         <p>What: Approximate and precise device location (GPS).</p>
         <p>Why: Location is used only to:</p>
         <ul>
-            <li>trace a live walk so the route you cover can be recorded, and</li>
-            <li>set the starting point of a journey ("use my location").</li>
+            <li>trace a live walk so the route you cover can be recorded,</li>
+            <li>set the starting point of a journey ("use my location"), and</li>
+            <li>send a trip to a friend, if you choose to share one.</li>
         </ul>
         <p>
             How it leaves your device: To turn coordinates into readable place names (for example,
             labelling the start and end of a route), coordinates may be sent to the OpenStreetMap
             Nominatim geocoding service, which returns a place name. Coordinates are used only to
-            obtain that name and are not stored by us for this purpose.
+            obtain that name and are not stored by us for this purpose. Map images also come from
+            OpenStreetMap, which can tell which area of the map is being viewed.
         </p>
         <p>
-            What we do not do: We do not store your raw GPS coordinates on our servers, and we do
-            not share your location with friends or use it for advertising.
+            Sharing a walk with a friend: The route of a live walk is saved on your device. If you tap
+            Share on that walk and pick a friend, the exact GPS route is sent to that friend through our
+            servers, including where the walk started and ended. If you started at home, your friend will
+            be able to see where that is. If you share a journey that began from "use my location", that
+            starting point is sent too. No route is sent to a friend unless you share it.
+        </p>
+        <p>
+            What we do not do: We do not show friends where you are now, we do not store your GPS
+            coordinates on our servers unless you share a trip, and we do not use your location for
+            advertising.
         </p>
         <p>
             Your control: Location access is optional. The app works without it; it is only requested
@@ -136,9 +146,12 @@
             this data is not shared with other users.
         </p>
         <p>
-            Friends can also share a trip (a virtual route plus the sharer's step and time result) into
-            your in-app inbox so you can walk the same route. Shared trips contain virtual map routes and
-            results — not your real-world GPS location.
+            You and your friends can also share trips, so the other person can walk the same route. A
+            shared trip contains the route, the place names at its start and end, the distance, the steps,
+            the start and finish times, and the sharer's name and friend code. For a journey on the
+            virtual map, this is the route that was planned. For a live walk, it is the real route
+            recorded by GPS, as described in Section 3.2. A shared trip goes to the friend's in-app inbox,
+            which only that friend can open.
         </p>
 
         <h3>3.4 Advertising</h3>
@@ -158,12 +171,12 @@
         <p>
             Your settings and progress (such as preferences, coins, owned items, and locale) are stored
             locally on your device using standard on-device storage. This data stays on your device unless
-            it is part of the public profile described above.
+            it is part of the public profile described above or a trip you choose to share.
         </p>
 
         <h2>4. How We Store and Protect Your Data</h2>
         <ul>
-            <li>Profile and friends data is stored using Google Firebase / Cloud Firestore, which acts as our service provider.</li>
+            <li>Profile, friends and shared trip data is stored using Google Firebase / Cloud Firestore, which acts as our service provider.</li>
             <li>All data transmitted by the app is encrypted in transit using industry-standard TLS/HTTPS.</li>
             <li>Access to your published profile is restricted by security rules so that only you (your anonymous user ID) can modify your own profile.</li>
         </ul>
@@ -200,6 +213,11 @@
             Your published profile and friends data remain in our backend so the friends feature continues
             to work. To request deletion of your published profile and associated data, email us at
             realgamesrealfun@outlook.com with your friend code, and we will delete it.
+        </p>
+        <p>
+            A trip you share stays in your friend's inbox on our servers until your friend dismisses it.
+            You cannot take it back in the app, but you can email us with your friend code and we will
+            delete it from our servers. We cannot remove a copy already saved on your friend's device.
         </p>
 
         <h2>8. Children's Privacy</h2>

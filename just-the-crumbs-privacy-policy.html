@@ -65,10 +65,11 @@
             real-world identity.
         </p>
         <p>
-            You may optionally sign in with Google to save your recipes to an account and access
-            them across devices. If you do, we receive basic profile information from your Google
-            account — your name, email address, and profile photo. If you first used the app as a
-            guest and then link a Google account, your guest recipes carry over to that account.
+            You may optionally sign in with Google, or with Apple where the app offers it, to save your
+            recipes to an account and access them across devices. From Google we receive your name, email
+            address, and profile photo. From Apple we receive your name and email address, or a private
+            relay address if you choose to hide your email. If you first used the app as a guest and then
+            sign in, your guest recipes carry over to that account.
         </p>
 
         <h2>3. Data We Collect and Why</h2>
@@ -91,10 +92,11 @@
         <h3>3.2 Account and profile data</h3>
         <p>What: A user profile associated with your account, which may contain:</p>
         <ul>
-            <li>your anonymous or Google-based user ID,</li>
+            <li>your user ID,</li>
             <li>your display name,</li>
-            <li>your email address (only if you sign in with Google), and</li>
-            <li>your profile photo URL (only if you sign in with Google).</li>
+            <li>your email address (only if you sign in with Google or Apple),</li>
+            <li>your profile photo URL (only if you sign in with Google), and</li>
+            <li>the public recipes you have chosen to hide.</li>
         </ul>
         <p>
             Why: To identify your account, associate your recipes with you, and show an author name
@@ -111,7 +113,13 @@
         <p>
             You may post comments on public recipes. Comments include the text you write and, unless
             you post anonymously, your display name. Comments on public recipes are visible to other
-            users.
+            users. Every comment is stored with your user ID, including anonymous ones, so that you can
+            delete it later.
+        </p>
+        <p>
+            If you like a public recipe, your like is stored with your user ID, and the number of likes is
+            shown to everyone. If you report a recipe, we store which recipe it was, its author, your user
+            ID, the reason, and any details you add, so that we can review it.
         </p>
         <p>
             You may also share a recipe using a short share code and a
@@ -196,8 +204,9 @@
         <h2>5. Third-Party Services</h2>
         <p>The app relies on the following third-party services, each of which has its own privacy policy:</p>
         <ul>
-            <li>Google Firebase (Authentication, Cloud Firestore, Firebase AI Logic): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noreferrer">https://firebase.google.com/support/privacy</a></li>
+            <li>Google Firebase (Authentication, Cloud Firestore, Firebase AI Logic, and App Check, which confirms that requests come from the genuine app): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noreferrer">https://firebase.google.com/support/privacy</a></li>
             <li>Google Sign-In: <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">https://policies.google.com/privacy</a></li>
+            <li>Sign in with Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">https://www.apple.com/legal/privacy/</a></li>
             <li>Google AdMob: <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">https://policies.google.com/privacy</a></li>
             <li>Google Gemini / Generative AI, via the Gemini Developer API (used for AI-assisted recipe import): <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noreferrer">https://ai.google.dev/gemini-api/terms</a></li>
         </ul>
@@ -211,8 +220,15 @@
         <p>
             Your recipes, profile, and comments remain in our backend so your account continues to
             work across sessions and devices. You can delete individual recipes within the app at any
-            time. To request deletion of your account and all associated data, email us at
-            realgamesrealfun@outlook.com and we will delete it.
+            time.
+        </p>
+        <p>
+            You can delete your account in the app: open the Profile tab and tap Delete account. This
+            deletes your profile, your recipes and the comments on them, your categories, and your shared
+            recipe links. Comments and likes you left on other people's recipes are not deleted
+            automatically, and we keep reports you filed for safety and moderation. To have those comments
+            and likes deleted, or if you cannot use the app, email us at realgamesrealfun@outlook.com. See
+            <a href="crumbs-account-deletion.html">how to delete your account</a>.
         </p>
 
         <h2>7. Children's Privacy</h2>
